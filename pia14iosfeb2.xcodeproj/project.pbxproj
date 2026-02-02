@@ -6,14 +6,62 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E85EB1402F30AB2400C0D139 /* RealityKitContent in Frameworks */ = {isa = PBXBuildFile; productRef = E85EB13F2F30AB2400C0D139 /* RealityKitContent */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		E85EB1162F30940700C0D139 /* pia14iosfeb2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = pia14iosfeb2.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E85EB1282F3096F300C0D139 /* pia14iosfeb2tv.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = pia14iosfeb2tv.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E85EB13B2F30AB2300C0D139 /* pia14iosfeb2vision.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = pia14iosfeb2vision.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E85EB13E2F30AB2300C0D139 /* RealityKitContent */ = {isa = PBXFileReference; lastKnownFileType = folder; path = RealityKitContent; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E85EB1362F309C2400C0D139 /* Exceptions for "pia14iosfeb2" folder in "pia14iosfeb2tv" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				FancyBoxView.swift,
+			);
+			target = E85EB1272F3096F300C0D139 /* pia14iosfeb2tv */;
+		};
+		E85EB1482F30AB2600C0D139 /* Exceptions for "pia14iosfeb2vision" folder in "pia14iosfeb2vision" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E85EB13A2F30AB2300C0D139 /* pia14iosfeb2vision */;
+		};
+		E85EB14D2F30D0D300C0D139 /* Exceptions for "pia14iosfeb2" folder in "pia14iosfeb2" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E85EB1152F30940700C0D139 /* pia14iosfeb2 */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		E85EB1182F30940700C0D139 /* pia14iosfeb2 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E85EB14D2F30D0D300C0D139 /* Exceptions for "pia14iosfeb2" folder in "pia14iosfeb2" target */,
+				E85EB1362F309C2400C0D139 /* Exceptions for "pia14iosfeb2" folder in "pia14iosfeb2tv" target */,
+			);
 			path = pia14iosfeb2;
+			sourceTree = "<group>";
+		};
+		E85EB1292F3096F300C0D139 /* pia14iosfeb2tv */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = pia14iosfeb2tv;
+			sourceTree = "<group>";
+		};
+		E85EB13C2F30AB2300C0D139 /* pia14iosfeb2vision */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E85EB1482F30AB2600C0D139 /* Exceptions for "pia14iosfeb2vision" folder in "pia14iosfeb2vision" target */,
+			);
+			path = pia14iosfeb2vision;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,6 +74,21 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E85EB1252F3096F300C0D139 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E85EB1382F30AB2300C0D139 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E85EB1402F30AB2400C0D139 /* RealityKitContent in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -33,6 +96,9 @@
 			isa = PBXGroup;
 			children = (
 				E85EB1182F30940700C0D139 /* pia14iosfeb2 */,
+				E85EB1292F3096F300C0D139 /* pia14iosfeb2tv */,
+				E85EB13C2F30AB2300C0D139 /* pia14iosfeb2vision */,
+				E85EB13D2F30AB2300C0D139 /* Packages */,
 				E85EB1172F30940700C0D139 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +107,18 @@
 			isa = PBXGroup;
 			children = (
 				E85EB1162F30940700C0D139 /* pia14iosfeb2.app */,
+				E85EB1282F3096F300C0D139 /* pia14iosfeb2tv.app */,
+				E85EB13B2F30AB2300C0D139 /* pia14iosfeb2vision.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		E85EB13D2F30AB2300C0D139 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				E85EB13E2F30AB2300C0D139 /* RealityKitContent */,
+			);
+			path = Packages;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -70,6 +146,51 @@
 			productReference = E85EB1162F30940700C0D139 /* pia14iosfeb2.app */;
 			productType = "com.apple.product-type.application";
 		};
+		E85EB1272F3096F300C0D139 /* pia14iosfeb2tv */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E85EB1302F3096F600C0D139 /* Build configuration list for PBXNativeTarget "pia14iosfeb2tv" */;
+			buildPhases = (
+				E85EB1242F3096F300C0D139 /* Sources */,
+				E85EB1252F3096F300C0D139 /* Frameworks */,
+				E85EB1262F3096F300C0D139 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E85EB1292F3096F300C0D139 /* pia14iosfeb2tv */,
+			);
+			name = pia14iosfeb2tv;
+			packageProductDependencies = (
+			);
+			productName = pia14iosfeb2tv;
+			productReference = E85EB1282F3096F300C0D139 /* pia14iosfeb2tv.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E85EB13A2F30AB2300C0D139 /* pia14iosfeb2vision */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E85EB1492F30AB2600C0D139 /* Build configuration list for PBXNativeTarget "pia14iosfeb2vision" */;
+			buildPhases = (
+				E85EB1372F30AB2300C0D139 /* Sources */,
+				E85EB1382F30AB2300C0D139 /* Frameworks */,
+				E85EB1392F30AB2300C0D139 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E85EB13C2F30AB2300C0D139 /* pia14iosfeb2vision */,
+			);
+			name = pia14iosfeb2vision;
+			packageProductDependencies = (
+				E85EB13F2F30AB2400C0D139 /* RealityKitContent */,
+			);
+			productName = pia14iosfeb2vision;
+			productReference = E85EB13B2F30AB2300C0D139 /* pia14iosfeb2vision.app */;
+			productType = "com.apple.product-type.application";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -77,10 +198,19 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
+				KnownAssetTags = (
+					mainimages,
+				);
 				LastSwiftUpdateCheck = 2620;
 				LastUpgradeCheck = 2620;
 				TargetAttributes = {
 					E85EB1152F30940700C0D139 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					E85EB1272F3096F300C0D139 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					E85EB13A2F30AB2300C0D139 = {
 						CreatedOnToolsVersion = 26.2;
 					};
 				};
@@ -100,6 +230,8 @@
 			projectRoot = "";
 			targets = (
 				E85EB1152F30940700C0D139 /* pia14iosfeb2 */,
+				E85EB1272F3096F300C0D139 /* pia14iosfeb2tv */,
+				E85EB13A2F30AB2300C0D139 /* pia14iosfeb2vision */,
 			);
 		};
 /* End PBXProject section */
@@ -112,10 +244,38 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E85EB1262F3096F300C0D139 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E85EB1392F30AB2300C0D139 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		E85EB1122F30940700C0D139 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E85EB1242F3096F300C0D139 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E85EB1372F30AB2300C0D139 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -256,6 +416,7 @@
 				DEVELOPMENT_TEAM = 6SGQZ32758;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = pia14iosfeb2/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +449,7 @@
 				DEVELOPMENT_TEAM = 6SGQZ32758;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = pia14iosfeb2/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -307,6 +469,130 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E85EB1312F3096F600C0D139 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6SGQZ32758;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = se.magictechnology.pia14iosfeb2tv;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		E85EB1322F3096F600C0D139 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6SGQZ32758;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = se.magictechnology.pia14iosfeb2tv;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		E85EB14A2F30AB2600C0D139 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6SGQZ32758;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(TARGET_NAME)/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = se.magictechnology.pia14iosfeb2vision;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 7;
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		E85EB14B2F30AB2600C0D139 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6SGQZ32758;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(TARGET_NAME)/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = se.magictechnology.pia14iosfeb2vision;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 7;
+				XROS_DEPLOYMENT_TARGET = 26.2;
 			};
 			name = Release;
 		};
@@ -331,7 +617,32 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		E85EB1302F3096F600C0D139 /* Build configuration list for PBXNativeTarget "pia14iosfeb2tv" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E85EB1312F3096F600C0D139 /* Debug */,
+				E85EB1322F3096F600C0D139 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E85EB1492F30AB2600C0D139 /* Build configuration list for PBXNativeTarget "pia14iosfeb2vision" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E85EB14A2F30AB2600C0D139 /* Debug */,
+				E85EB14B2F30AB2600C0D139 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E85EB13F2F30AB2400C0D139 /* RealityKitContent */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RealityKitContent;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = E85EB10E2F30940700C0D139 /* Project object */;
 }
